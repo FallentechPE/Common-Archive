@@ -1,0 +1,6 @@
+name: Common
+author: Infernus101
+main: Common\Main
+version: 3.0.0
+api: [3.4.0, 4.0.0, 5.0.0]
+description: Common plugin for all the working servers
